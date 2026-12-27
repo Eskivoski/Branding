@@ -1,22 +1,24 @@
 # Eskivoski Games
 
-![Logo de Eskivoski Games](eskivoski-1024.webp)
+Use [Coordination](https://github.com/Eskivoski/Coordination) to ask questions, report bugs, and track development tasks.
 
-Recursos oficiales de marca de Eskivoski Games.
+![Eskivoski Games logo](eskivoski-1024.webp)
 
-## Imágenes
+Official Eskivoski Games brand assets.
 
-- [Logo principal (WebP)](eskivoski-1024.webp)
-- [Fondo de escritorio en español](Fondo%20de%20escritorio.png)
-- [Fondo de escritorio en inglés](Fondo%20de%20escritorio%20en%20ingl%C3%A9s.png)
-- [Fondo de escritorio en chino](Fondo%20de%20escritorio%20en%20chino.png)
-- [Icono para Discord](Icono%20Discord.png)
+## Images
 
-## Documentos PDF
+- [Primary logo (WebP)](eskivoski-1024.webp)
+- [Spanish desktop wallpaper](Fondo%20de%20escritorio.png)
+- [English desktop wallpaper](Fondo%20de%20escritorio%20en%20ingl%C3%A9s.png)
+- [Chinese desktop wallpaper](Fondo%20de%20escritorio%20en%20chino.png)
+- [Discord icon](Icono%20Discord.png)
 
-- [Guía de marca](Eskivoski-guia-de-marca.pdf)
-- [Arte vectorial para imprenta, 500 mm](Eskivoski-imprenta-vectorial-500mm.pdf)
+## PDF documents
 
-## Iconos
+- [Brand guide](Eskivoski-guia-de-marca.pdf)
+- [Print-ready vector artwork, 500 mm](Eskivoski-imprenta-vectorial-500mm.pdf)
+
+## Icons
 
 - [Favicon](favicon.ico)
